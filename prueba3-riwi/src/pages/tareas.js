@@ -1,8 +1,17 @@
+/**
+ * Tasks Page - Main task listing and management for regular users
+ * Allows creating, editing, deleting, and assigning tasks
+ */
 import { loadView } from "../router.js";
 import { getUser } from "../services/authService.js";
 import { getTasks, asignarTarea, createTask, updateTask, deleteTask } from "../services/taskService.js";
 
+/**
+ * Initializes the tasks page
+ * Sets up form listeners and renders the task list
+ */
 export async function initTareas() {
+  // Verify user is logged in
   const user = getUser();
   if (!user) {
     loadView("login");
@@ -117,6 +126,11 @@ export async function initTareas() {
   await renderTasks(user);
 }
 
+/**
+ * Displays a feedback message to the user (success or error)
+ * @param {string} message - Message to display
+ * @param {string} type - Type of feedback: "success" or "error"
+ */
 function showFeedback(message, type = "success") {
   const feedback = document.getElementById("user-feedback");
   if (!feedback) return;

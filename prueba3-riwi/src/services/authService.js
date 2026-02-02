@@ -1,3 +1,8 @@
+/**
+ * Auth Service - Handles user authentication and profile management
+ * Provides functions for login, logout, registration, and user data access
+ */
+
 // Get user from localStorage
 export function getUser() {
   const data = localStorage.getItem("user");

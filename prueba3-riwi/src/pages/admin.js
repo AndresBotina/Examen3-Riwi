@@ -1,7 +1,15 @@
+/**
+ * Admin Page - Dashboard for task management (admin only)
+ * Provides full CRUD operations on tasks and displays metrics
+ */
 import { loadView } from "../router.js";
 import { isAdmin } from "../services/authService.js";
 import { getTasks, createTask, updateTask, deleteTask } from "../services/taskService.js";
-// Text to test connection
+
+/**
+ * Initializes the admin dashboard
+ * Restricted to admin users only
+ */
 export async function initAdmin() {
   // Protection: admin only
   if (!isAdmin()) {
@@ -48,6 +56,11 @@ export async function initAdmin() {
     }
   });
 
+  /**
+   * Displays admin feedback message
+   * @param {string} message - Message to display
+   * @param {string} type - "success" or "error"
+   */
   function showAdminFeedback(message, type = "success") {
     const feedback = document.getElementById("admin-feedback");
     if (!feedback) return;

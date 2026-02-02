@@ -1,12 +1,20 @@
+/**
+ * Registration Page - Handles new user account creation
+ */
 import { loadView } from "../router.js";
 import { registrarUsuario } from "../services/authService.js";
 
+/**
+ * Initializes the registration page functionality
+ * Handles form submission and navigation back to login
+ */
 export function initRegistro() {
   const form = document.getElementById("registro_form");
 
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
 
+    // Get form values
     const name = document.getElementById("name").value;
     const email = document.getElementById("email").value;
     const password = document.getElementById("password").value;

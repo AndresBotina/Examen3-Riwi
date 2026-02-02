@@ -1,6 +1,13 @@
+/**
+ * Profile Page - Displays and allows editing of user profile information
+ */
 import { loadView } from "../router.js";
 import { getUser, getUserById, updateUser } from "../services/authService.js";
 
+/**
+ * Initializes the profile page
+ * Loads user data and sets up the profile update form
+ */
 export async function initPerfil() {
     const user = getUser();
     if (!user) {
@@ -65,6 +72,11 @@ export async function initPerfil() {
     });
 }
 
+/**
+ * Displays feedback message on the profile page
+ * @param {string} message - Message to display
+ * @param {string} type - "success" or "error"
+ */
 function showPerfilFeedback(message, type = "success") {
     const feedback = document.getElementById("perfil-feedback");
     if (!feedback) return;

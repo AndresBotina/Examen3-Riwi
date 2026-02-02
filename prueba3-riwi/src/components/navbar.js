@@ -1,6 +1,14 @@
+/**
+ * Navbar Component - Dynamic navigation bar based on user role and current view
+ */
 import { loadView } from "../router.js";
 import { isAdmin, logout } from "../services/authService.js";
 
+/**
+ * Renders the navigation bar dynamically
+ * Shows different options based on user role (admin/user) and current view
+ * @param {string} view - Current active view name
+ */
 export function renderNavbar(view) {
   const navbarContainer = document.getElementById("navbar");
   const user = JSON.parse(localStorage.getItem("user"));

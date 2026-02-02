@@ -1,3 +1,8 @@
+/**
+ * Task Service - Handles all task-related API operations
+ * Provides CRUD operations for tasks and assignment management
+ */
+
 // Get all tasks
 export async function getTasks() {
     try {

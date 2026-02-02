@@ -1,6 +1,13 @@
+/**
+ * Login Page - Handles user authentication
+ */
 import { loadView } from "../router.js";
 import { login } from "../services/authService.js";
 
+/**
+ * Initializes the login page functionality
+ * Sets up form submission and navigation to registration
+ */
 export function initLogin() {
   const form = document.getElementById("login_form");
 
@@ -8,6 +15,7 @@ export function initLogin() {
   form.addEventListener("submit", async (e) => {
     e.preventDefault(); // Prevent page reload
 
+    // Get form input values
     const email = document.getElementById("email").value;
     const password = document.getElementById("password").value;
 

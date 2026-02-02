@@ -1,8 +1,17 @@
+/**
+ * My Tasks Page - Shows tasks assigned to the current user
+ * Allows marking tasks as completed
+ */
 import { loadView } from "../router.js";
 import { getUser } from "../services/authService.js";
 import { getMisAsignaciones, cambiarEstadoTarea, getTaskById } from "../services/taskService.js";
 
+/**
+ * Initializes the user's assigned tasks page
+ * Loads and displays all tasks assigned to the current user
+ */
 export async function initMisTareas() {
+    // Verify user authentication
     const user = getUser();
     if (!user) {
         loadView("login");
@@ -105,6 +114,11 @@ export async function initMisTareas() {
     });
 }
 
+/**
+ * Displays feedback message on the My Tasks page
+ * @param {string} message - Message to show
+ * @param {string} type - "success" or "error"
+ */
 function showMisTareasFeedback(message, type = "success") {
     const feedback = document.getElementById("mis-tareas-feedback");
     if (!feedback) return;
