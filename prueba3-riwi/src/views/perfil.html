@@ -1,0 +1,65 @@
+<div style="max-width: 1000px; margin: 20px auto; padding: 20px;">
+    <h1>Mi Perfil</h1>
+    <p style="color: #666; margin-bottom: 20px;">Gestiona tu información personal</p>
+
+    <!-- Feedback Container -->
+    <div id="perfil-feedback"
+        style="margin-bottom: 20px; display: none; padding: 10px; border-radius: 4px; text-align: center;"></div>
+
+    <div style="display: flex; gap: 30px; flex-wrap: wrap;">
+        <!-- Columna Izquierda: Información -->
+        <div
+            style="flex: 1; min-width: 300px; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); align-self: start;">
+            <div style="text-align: center; margin-bottom: 20px;">
+                <div
+                    style="width: 80px; height: 80px; background: #333; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 32px; margin: 0 auto;">
+                    <span id="avatar-initial">...</span>
+                </div>
+                <h2 id="static_name" style="margin-top: 10px; margin-bottom: 5px;">...</h2>
+                <p id="static_role"
+                    style="color: #666; text-transform: capitalize; background: #e9ecef; display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 14px;">
+                    ...</p>
+            </div>
+
+            <div style="border-top: 1px solid #eee; padding-top: 20px;">
+                <p style="margin-bottom: 10px;"><strong>Email:</strong> <span id="static_email">...</span>
+                </p>
+                <p style="margin-bottom: 10px;"><strong>ID:</strong> <span id="static_id">...</span></p>
+            </div>
+        </div>
+
+        <!-- Columna Derecha: Formulario -->
+        <div
+            style="flex: 2; min-width: 300px; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
+            <h3 style="margin-top: 0; margin-bottom: 20px; border-bottom: 1px solid #eee; padding-bottom: 10px;">Editar
+                Información</h3>
+
+            <form id="perfil_form">
+                <div style="margin-bottom: 15px;">
+                    <label style="display: block; margin-bottom: 5px; font-weight: bold;">Nombre Completo:</label>
+                    <input type="text" id="perfil_name" placeholder="Tu nombre" required
+                        style="width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 4px;">
+                </div>
+
+                <div style="margin-bottom: 15px;">
+                    <label style="display: block; margin-bottom: 5px; font-weight: bold;">Email:</label>
+                    <input type="email" id="perfil_email" placeholder="Tu email" required
+                        style="width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 4px;">
+                </div>
+
+                <div style="margin-bottom: 20px;">
+                    <label style="display: block; margin-bottom: 5px; font-weight: bold;">Nueva Contraseña:</label>
+                    <input type="password" id="perfil_password" placeholder="Dejar vacío para mantener la actual"
+                        style="width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 4px;">
+                    <p style="font-size: 12px; color: #888; margin-top: 5px;">Solo llena este campo si deseas cambiar tu
+                        clave.</p>
+                </div>
+
+                <button type="submit"
+                    style="background: #0d6dfd9d; color: white; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer; font-size: 16px;">
+                    Guardar Cambios
+                </button>
+            </form>
+        </div>
+    </div>
+</div>

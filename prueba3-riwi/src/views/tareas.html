@@ -1,0 +1,29 @@
+<div style="max-width: 1000px; margin: 20px auto; padding: 20px;">
+    <h1>Tareas Disponibles</h1>
+    <p style="color: #666; margin-bottom: 20px;">Selecciona las tareas que quieres asignarte</p>
+    <div id="action-container-user" style="margin-bottom: 20px;">
+        <div id="user-feedback"
+            style="margin-bottom: 10px; display: none; padding: 10px; border-radius: 4px; text-align: center;"></div>
+        <button id="btnCrearTarea" style="background: #f7f7f7; color: rgb(0, 0, 0);">Crear Nueva Tarea</button>
+        <div id="form-container"
+            style="display: none; background: #f9f9f9; padding: 15px; margin-top: 10px; border: 1px solid #ddd;">
+            <h3 id="form-title">Crear Tarea</h3>
+            <form id="form-tarea-user" novalidate>
+                <input type="text" id="titulo" placeholder="Título" required>
+                <textarea id="descripcion" placeholder="Descripción" rows="2"></textarea>
+                <input type="date" id="fechaLimite" required>
+                <select id="prioridad" required>
+                    <option value="alta">Alta</option>
+                    <option value="media">Media</option>
+                    <option value="baja">Baja</option>
+                </select>
+                <button type="submit" style="margin-top: 10px;">Guardar</button>
+                <button type="button" id="btnCancelar"
+                    style="margin-top: 10px; background: #999; color: white;">Cancelar</button>
+            </form>
+        </div>
+    </div>
+    <div id="tareas-lista" style="margin-top: 20px;">
+        <p>Cargando tareas...</p>
+    </div>
+</div>

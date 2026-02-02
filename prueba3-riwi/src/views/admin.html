@@ -1,0 +1,32 @@
+<div style="max-width: 1200px; margin: 20px auto; padding: 20px;">
+  <h1>Panel Administrador</h1>
+
+  <!-- Formulario crear/editar tarea -->
+  <div style="background: #ecf0f1; padding: 1px; border-radius: 20px; margin-bottom: 30px;">
+    <div id="admin-feedback"
+      style="margin: 10px; display: none; padding: 10px; border-radius: 4px; text-align: center;"></div>
+    <h3>Crear Nueva Tarea</h3>
+    <form id="form-crear-tarea">
+      <input type="text" id="titulo" placeholder="Título de la tarea" required>
+      <textarea id="descripcion" placeholder="Descripción de la tarea" rows="3" style="resize: vertical;"></textarea>
+      <div style="display: flex; gap: 10px;">
+        <input type="date" id="fechaLimite" required style="flex: 1;">
+        <select id="prioridad" required style="flex: 1;">
+          <option value="">Prioridad</option>
+          <option value="alta">Alta</option>
+          <option value="media">Media</option>
+          <option value="baja">Baja</option>
+        </select>
+        <select id="estado" required style="flex: 1;">
+          <option value="pendiente">Pendiente</option>
+          <option value="en-progreso">En Progreso</option>
+          <option value="completada">Completada</option>
+        </select>
+      </div>
+      <button type="submit" style="background: #000000; color: white; margin-top: 10px;">Crear Tarea</button>
+    </form>
+  </div>
+
+  <h3>Todas las Tareas</h3>
+  <div id="admin-tareas-lista"></div>
+</div>
